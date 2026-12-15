@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PhonePad" parent="@android:style/Theme.Material.NoActionBar">
+        <!-- Cegah kedipan putih saat app dibuka -->
+        <item name="android:windowBackground">@drawable/bg_main</item>
+        <item name="android:colorBackground">#0E131F</item>
+    </style>
+</resources>

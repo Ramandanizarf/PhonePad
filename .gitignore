@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Pengaturan lokal (berisi path komputermu)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Hasil build / kunci
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
